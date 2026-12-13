@@ -1,13 +1,13 @@
---- 
-layout: recipe 
-date: 2026-06-16T15:00:00+01:00 
+---
+layout: recipe
+date: 2026-06-16T15:00:00+01:00
 draft: false
 title: "Kedgeree"
-tags: 
-- Schottland 
-ingredients: 
-  - 6 große Eier
-  - Geräucherter Schellfisch (Finnan Haddie)
+tags:
+- Schottland
+ingredients:
+  - 6 Eier
+  - Geräucherter Schellfisch (Finnan haddie)
   - Basmatireis
   - 500 ml Hühnerbrühe
   - 1 Zwiebel (227 g)
@@ -26,17 +26,18 @@ ingredients:
   - 1 Zitrone (oder eine eingelegte Zitrone)
   - Butter
   - Salz und Pfeffer
- 
-directions: 
+
+directions:
   - Die Eier in kochendem Wasser hartkochen (ca. 8 Minuten).
   - Die Gewürze im Mörser zerstossen.
-  - In einer Pfanne die Butter bei mittlerer Hitze schmelzen lassen. Die Zwiebel in Ringe schneiden und dazugeben, garen, bis sie weich ist.  
-  - Die Gewürze dazugeben und unter Rühren kurz mit anschwitzen.
-  - Den Reis unterrühren und die Brühe darübergießen, je nach Brühe salzen.
-  - Eine Halbe Zitrone zum Reis geben.
+  - In einer Pfanne die Butter bei mittlerer Hitze schmelzen lassen. Die Zwiebel in Ringe schneiden, zur Butter geben und garen, bis sie weich ist.
+  - Die Gewürze zugeben und unter Rühren kurz anschwitzen.
+  - Den Reis unterrühren und die Brühe darübergiessen, je nach Brühe salzen.
+  - Eine halbe Zitrone zum Reis geben.
   - Kochen, bis der Reis gar ist, und mit Salz und Pfeffer abschmecken.
   - Die Petersilie und den Koriander kleinhacken und zusammen mit dem Fisch unterrühren.
-  - Die Zitrone in Schnitze schneiden.
-  - Die geschälten und geviertelten Eier darüber verteilen und mit den Zitronenschnitzen anrichten.
+  - Die Zitrone in Spalten schneiden.
+  - Die geschälten und geviertelten Eier darüber verteilen und mit den Zitronenspalten anrichten.
 ---
+
 
