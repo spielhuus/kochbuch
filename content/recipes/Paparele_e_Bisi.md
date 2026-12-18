@@ -17,21 +17,23 @@ ingredients:
 - 1 Zwiebel
 - 1 Bund glatte Petersilie
 - 300 g gefrorene Erbsen
+- 100 ml Weisswein (optional)
 - 120 ml Hühnerbrühe
 - 500 g Tagliatelle
 - 60 g Pecorino, frisch gerieben
 - Salz, Pfeffer aus der Mühle
 
 directions:
-- Den Speck in feine Würfel schneiden (Pancetta in kleine Würfel, geräuchterter Speck in feine Streifen). Die Butter in der Bratpfanne schmelzen und den Speck bei mittlerer Hitze goldbraun und knusprig anbraten.
-- Die Zwiebel in feine Ringe schneiden und dazugeben; 2 Minuten mitdünsten, bis sie glasig sind.
-- Die Petersilie fein hacken und die Hälfte davon zum Speck geben, kurz unterrühren.
-- Erbsen und Brühe dazugiessen und alles bei kleiner Hitze 8 bis 10 Minuten sanft köcheln lassen – die Erbsen sollen gerade gar sein und die Brühe noch sämig, nicht ganz eingekocht.
-- Parallel dazu die Tagliatelle in reichlich gesalzenem Wasser al dente kochen.
-- Die Tagliatelle abschütten und dabei 1 bis 2 dl Nudelwasser zurückbehalten.
-- Die Tagliatelle in die Pfanne zum Speck und zu den Erbsen geben und bei mittlerer Hitze 1 Minute darin durchschwenken.
-- Die Pfanne vom Herd nehmen: Pecorino und nach und nach etwas Nudelwasser darunterrühren, bis eine cremige Konsistenz entsteht.
-- Übrige Petersilie unterheben und mit Salz und Pfeffer abschmecken – der Pecorino salzt stark, das Salz also zuletzt beurteilen.
+- Den Speck oder die Pancetta fein würfeln und mit der Butter in einer Bratpfanne bei mittlerer Hitze anbraten.
+- Die Zwiebel in feine Ringe schneiden, dazugeben und mitbraten.
+- Die Petersilie fein hacken und unterrühren.
+- Den Weisswein dazugeben und einkochen lassen.
+- Die Brühe dazugiessen und alles bei kleiner Hitze köcheln lassen.
+- Parallel dazu das Nudelwasser reichlich salzen und die Tagliatelle darin al dente kochen.
+- Die gefrorenen Erbsen etwa 3 bis 5 Minuten vor Ende der Kochzeit zur Sauce geben und mitköcheln lassen, bis sie gar sind.
+- Die Tagliatelle abschütten und dabei etwas Nudelwasser zurückbehalten.
+- Die Tagliatelle in die Pfanne zum Speck und zu den Erbsen geben und bei mittlerer Hitze darin durchschwenken.
+- Die Pfanne vom Herd nehmen. Den Pecorino einrühren und nach und nach etwas Nudelwasser dazugeben, bis eine cremige Konsistenz entsteht.
+- Erst zum Schluss mit Salz und Pfeffer abschmecken, da Speck beziehungsweise Pancetta, Brühe und Pecorino bereits Salz enthalten.
 ---
-
 
