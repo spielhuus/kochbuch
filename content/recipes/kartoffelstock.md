@@ -7,18 +7,19 @@ tags:
   - Schweiz
 
 ingredients:
-- 1 kg Kartoffeln 
-- 2 Scheiben Sellerie 
-- Milch 
-- Butter 
-- Salz 
-- Muskatnuss 
+- 1.5 kg mehlige Kartoffeln (mittelgross)
+- 150 ml Milch
+- 150 ml Sahne (Rahm)
+- 150 g kalte Butter
+- Salz
+- Muskatnuss
 
 directions:
-- Rohe Kartoffeln in Würfel schneiden und in einer Eisenpfanne langsam braten, bis sie gar sind. 
-- Zwei Scheiben Sellerie schneiden und anbraten. 
-- Den angebratenen Sellerie in Würfel schneiden und in wenig Wasser weich kochen. 
-- Den gekochten Sellerie pürieren und zu den gebratenen Kartoffeln geben. 
-- Mit einem Kartoffelstampfer die Kartoffeln und den Sellerie zu einem Stock stampfen. 
-- Mit Milch, Butter, Salz und Muskatnuss abschmecken. 
+- Den Backofen auf 185–190 °C Umluft vorheizen.
+- Die gewaschenen Kartoffeln ungeschält direkt auf ein Backblech legen und ca. 60 bis 90 Minuten im Ofen weich garen.
+- Währenddessen Milch und Rahm in einem Topf erhitzen und mit Salz sowie frisch geriebener Muskatnuss abschmecken.
+- Die Kartoffeln aus dem Ofen nehmen, kurz ausdämpfen lassen und noch heiss schälen.
+- Die heissen Kartoffeln entweder durch ein Passevite (Flotte Lotte) drehen für ein samtiges Ergebnis, oder nach Wunsch nur grob mit dem Stampfer zerdrücken für eine rustikale Struktur.
+- Die heisse Milch-Rahm-Mischung nach und nach angiessen und den Kartoffelstock mit einer Holzkelle oder einem Schwingbesen luftig aufschlagen.
+- Die kalte Butter stückchenweise unterziehen, bis der Stock seidig glänzt, und nochmals mit Salz und Muskatnuss abschmecken.
 ---

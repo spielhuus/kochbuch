@@ -29,15 +29,17 @@ ingredients:
 
 directions:
   - Die Eier in kochendem Wasser hartkochen (ca. 8 Minuten).
-  - Die Gewürze im Mörser zerstossen.
+  - Die Kardamomkapseln, Koriandsamen, Kreuzkümmel, schwarze Pfefferkörner, Fenchelsamen und Sternanis im Mörser zerstossen. Kurkuma und geriebene Muskatnuss hinzufügen.
   - In einer Pfanne die Butter bei mittlerer Hitze schmelzen lassen. Die Zwiebel in Ringe schneiden, zur Butter geben und garen, bis sie weich ist.
   - Die Gewürze zugeben und unter Rühren kurz anschwitzen.
-  - Den Reis unterrühren und die Brühe darübergiessen, je nach Brühe salzen.
+  - Den Reis unterrühren und die Brühe darübergiessen, die Zimtstange hinzufügen und je nach Brühe salzen.
   - Eine halbe Zitrone zum Reis geben.
   - Kochen, bis der Reis gar ist, und mit Salz und Pfeffer abschmecken.
   - Die Petersilie und den Koriander kleinhacken und zusammen mit dem Fisch unterrühren.
   - Die Zitrone in Spalten schneiden.
   - Die geschälten und geviertelten Eier darüber verteilen und mit den Zitronenspalten anrichten.
 ---
+
+
 
 
