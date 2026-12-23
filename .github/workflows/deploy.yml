@@ -23,7 +23,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Install Dart Sass
-        run: sudo npm install -g sass
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo sass/dart-sass --pattern "*-linux-x64.tar.gz" -O /tmp/dart-sass.tar.gz
+          sudo tar -xzf /tmp/dart-sass.tar.gz -C /usr/local
+          sudo chmod -R a+rX /usr/local/dart-sass
+          echo "/usr/local/dart-sass" >> $GITHUB_PATH
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
@@ -39,6 +45,7 @@ jobs:
         env:
           HUGO_BASEURL: ${{ steps.pages.outputs.base_url }}/
         run: |
+          sass --version
           echo "Building production with baseURL: $HUGO_BASEURL"
           hugo --gc --minify
 

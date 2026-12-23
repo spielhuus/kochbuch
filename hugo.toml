@@ -1,5 +1,5 @@
 baseURL = "http://localhost:3000"
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'kochbuch'
 
 
